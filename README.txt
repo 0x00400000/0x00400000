@@ -1,1 +1,1 @@
-Software Engineer at ERG
+Software Engineer
